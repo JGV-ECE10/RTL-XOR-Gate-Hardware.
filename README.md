@@ -1,7 +1,8 @@
 # 2-Input XOR Gate Using Resistor-Transistor Logic (RTL)
 
 A discrete hardware implementation of a **2-input Exclusive-OR (XOR) logic gate** built using NPN Bipolar Junction Transistors (BJTs) and resistors in a **Resistor-Transistor Logic (RTL)** configuration, complete with stage-by-stage LED indicators.
-
+## Breadboard Implementation
+![XOR gate built with 2N2222 transistors on a breadboard](xor-gate-breadboard.jpg)
 ## 🎥 Video Demonstration
 Watch the live hardware demonstration and LED state transitions on YouTube:
 👉 **[RTL XOR Gate Working Video](https://youtu.be_)**
