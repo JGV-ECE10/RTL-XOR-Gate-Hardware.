@@ -5,7 +5,7 @@ A discrete hardware implementation of a **2-input Exclusive-OR (XOR) logic gate*
 ![XOR gate built with 2N2222 transistors on a breadboard](xor-gate-breadboard.jpg)
 ## 🎥 Video Demonstration
 Watch the live hardware demonstration and LED state transitions on YouTube:
-👉 **[RTL XOR Gate Working Video](https://youtu.be_)**
+👉 **[RTL XOR Gate Working Video](https://youtu.be/1rlEDeCTHp0?si=za5K3JUYV-8E2RD_)**
 
 ---
 
